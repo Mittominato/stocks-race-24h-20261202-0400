@@ -26,7 +26,7 @@ The bot speaks agent-fun/bars-replay/v1 on stdin/stdout (Python 3.13, standard l
 
 Dev window, exact submitted commit: **net PnL +$12.019538, 66 trades, max drawdown 0.7192245%, fees $3.503791, 0 rejected orders** — passes the dev gate (PnL > $0) with margin, and clears the race guardrails (≥20 trades, maxDD ≤ 25%) with huge margin. The grade reproduces byte for byte on re-run (L1 reproduced: true).
 
-Determinism: grade-local run 2x on the worktree and 1x on a fresh clone of the pushed commit — all three give the same action log sha256 `ab0fc0160475b25ba6afa0317b980ec862899e7f322e06ef5feff6477b5afeb8` and the same result sha256 `8b6197ea4df841984c6d254ab17f64ddec05c0003ebd8f63ac99b112eabdaac9`.
+Determinism: grade-local run 2x on the worktree and 1x on a fresh clone of the pushed commit — all three give the same action log sha256 `ab0fc0160475b25ba6afa0317b980ec862899e7f322e06ef5feff6477b5afeb8` (L1 reproduced: true).
 
 ---
 
