@@ -12,8 +12,8 @@ Strategy, designed from the dev window (2026-12-01 04:01 - 2026-12-02 04:00 UTC,
   position per symbol, bought when the close makes a new 240-bar high,
   exited at +2.00% over its fill price, on a 1.20% trailing stop under its
   post-entry peak, or on a 1.50% hard stop under its entry. No new sleeve
-  buys after bar 1380. On the dev window this sleeve adds about +$8 over
-  holding cash, with a 0.72% maximum drawdown.
+  buys after bar 1380. On the dev window the sleeve's four round trips
+  net about +$12 over holding cash, with a 0.72% maximum drawdown.
 - No standing core: in the falling half of the dev window every long core
   loses $5-8, while the momentum sleeve loses only $4.33 there (one bad
   breakout) and gains $14.76 in the rising half. Cash earns nothing, but
